@@ -1,5 +1,48 @@
 [
  {
+  "id": "roasted-cabbage-beans-parmesan-cream",
+  "title": "Roasted Cabbage & Beans with Parmesan Cream",
+  "kind": "food",
+  "totalTime": "35 min",
+  "servings": "4 as a main, 6 as a side",
+  "tags": [
+   "side",
+   "meatless",
+   "vegetarian",
+   "cabbage",
+   "beans",
+   "oven",
+   "fast",
+   "weeknight"
+  ],
+  "source": "NYT Cooking - Christian Reynoso",
+  "url": "https://cooking.nytimes.com/recipes/795466635-roasted-cabbage-and-beans-with-parmesan-cream",
+  "ingredients": [
+   "1 small green cabbage, about 2 lb",
+   "5 Tbsp extra-virgin olive oil, divided, plus more as needed",
+   "Kosher salt (Diamond Crystal) and black pepper",
+   "1 cup creme fraiche or sour cream",
+   "1 cup finely grated Parmesan (about 2 oz), plus more to serve",
+   "2 to 3 Tbsp lemon juice",
+   "2 to 3 Tbsp water",
+   "2 cloves garlic, finely grated",
+   "2 (15-oz) cans cannellini or butter beans, drained and rinsed",
+   "Parsley leaves, optional",
+   "OPTIONAL CRISPY GARLIC TOPPING: 3 Tbsp olive oil + 4 cloves garlic, thinly sliced"
+  ],
+  "steps": [
+   "Put a rack on the BOTTOM of the oven and heat it to 450F. Cut the cabbage through the core into 6 thick wedges, leaving enough core on each so the leaves hold together.",
+   "Put the wedges on a sheet pan. Drizzle with 3 Tbsp of the olive oil and salt generously - all sides, and down between any leaves you can pull apart. Arrange cut-side down and roast on the bottom rack until deeply browned underneath, 10-15 min.",
+   "Meanwhile, stir together the creme fraiche, Parmesan, 2 Tbsp lemon juice, 2 Tbsp water and the grated garlic. Add another Tbsp of water if needed so it is loose enough to spread on a plate. Taste, then salt and add more lemon if you want it sharper.",
+   "Turn the wedges over, scatter the beans around them, drizzle with the remaining 2 Tbsp oil, season with salt and pepper, and roast another 10-12 min, until the cabbage edges are deeply browned and tender through the middle and some beans have blistered.",
+   "Spread the Parmesan cream across a platter. Lay the cabbage and beans over it. Finish with more Parmesan, black pepper and parsley.",
+   "CRISPY GARLIC, if doing it: 3 Tbsp olive oil and 4 thinly sliced garlic cloves in a small saucepan over medium-LOW, about 7 min, until pale golden and crisp. Lift the garlic out with a slotted spoon, spoon the garlic oil over the cabbage and scatter the crisp garlic on top."
+  ],
+  "notes": "BOTTOM RACK AND 450F - both matter. The bottom rack puts the cut face closest to the heat, which is what gives you the deep brown crust instead of steamed cabbage. Do not move it to the middle. CUT THROUGH THE CORE and leave some attached to every wedge, or the leaves fall apart on the pan and you get roasted shreds instead of wedges. SALT BETWEEN THE LEAVES, not just the outside. Pull the outer layers apart gently and get oil and salt down in there - cabbage is bland in the middle otherwise. THE CREAM IS NOT COOKED. It is creme fraiche, Parmesan, lemon, garlic and water, stirred cold and spread on the platter. Make it while the cabbage roasts. Loosen it with water until it spreads like a thick yogurt; too stiff and the cabbage just sits on a lump. THE BEANS GO IN HALFWAY, when you flip the cabbage. Any earlier and they dry out and split; you want some of them blistered, not all of them shriveled. THE CRISPY GARLIC TOPPING IS WORTH THE 7 MINUTES - it is the recipe's own tip and it is the difference between good and very good. Medium-LOW heat; garlic goes from golden to burnt and bitter in seconds. SODIUM runs about 1,284 mg a serving, mostly from the Parmesan. Salt the cabbage properly but go easy on the cream. SOUR CREAM works in place of creme fraiche and is what most people will have; it is slightly tangier and a little thinner, so use less water. DAIRY-FREE / LESS SALT: a commenter's swap is 1/2 cup raw cashews plus 2 Tbsp nutritional yeast and a grated garlic clove, blitzed to crumbs and salted - it is not Parmesan, but it gives umami. SERVES 4 as a vegetable main or 6 alongside something else. Good next to roast chicken, sausages or pork.",
+  "createdAt": "2026-12-01T12:00:00.000Z",
+  "rating": 0
+ },
+ {
   "id": "lemon-parmesan-zucchini",
   "title": "Garlic Lemon Parmesan Roasted Zucchini",
   "kind": "food",
