@@ -321,5 +321,79 @@
   "rating": 0,
   "createdAt": "2026-10-12T12:00:00.000Z",
   "updatedAt": "2026-10-14T18:00:00.000Z"
+ },
+ {
+  "id": "blackberry-apple-breakfast-bakes",
+  "title": "Blackberry & Apple Breakfast Bakes",
+  "kind": "food",
+  "totalTime": "40-45 min (10-15 min hands-on)",
+  "servings": "8 bakes (half batch 4, quarter batch 2)",
+  "tags": [
+   "kids",
+   "breakfast",
+   "freezer",
+   "make ahead",
+   "no added sugar"
+  ],
+  "source": "Adapted from @baby_led_weaning_cookbook (Instagram)",
+  "url": "https://www.instagram.com/p/DgxKGoajqao/",
+  "ingredients": [
+   "1 cup plain Greek yogurt (thick, full-fat best)",
+   "1 cup all-purpose flour",
+   "1 1/2 tsp baking powder",
+   "1/8 tsp salt",
+   "1/2 tsp ground cinnamon",
+   "2 large eggs",
+   "1 tsp vanilla extract",
+   "1 apple, diced small",
+   "1/2 cup blackberries, halved (or blueberries)"
+  ],
+  "scales": {
+   "Full (8)": [
+    "1 cup plain Greek yogurt (thick, full-fat best)",
+    "1 cup all-purpose flour",
+    "1 1/2 tsp baking powder",
+    "1/8 tsp salt",
+    "1/2 tsp ground cinnamon",
+    "2 large eggs",
+    "1 tsp vanilla extract",
+    "1 apple, diced small",
+    "1/2 cup blackberries, halved (or blueberries)"
+   ],
+   "Half (4)": [
+    "1/2 cup plain Greek yogurt",
+    "1/2 cup all-purpose flour",
+    "3/4 tsp baking powder",
+    "Pinch of salt",
+    "1/4 tsp ground cinnamon",
+    "1 large egg",
+    "1/2 tsp vanilla extract",
+    "1/2 apple, diced small",
+    "1/4 cup blackberries, halved (or blueberries)"
+   ],
+   "Quarter (2)": [
+    "1/4 cup plain Greek yogurt",
+    "1/4 cup all-purpose flour",
+    "1/4 tsp + a pinch baking powder",
+    "Pinch of salt",
+    "1/8 tsp ground cinnamon",
+    "1/2 large egg (beat 1 egg, use about 2 Tbsp)",
+    "1/4 tsp vanilla extract",
+    "1/4 apple, diced small",
+    "2 Tbsp blackberries, halved (or blueberries)"
+   ]
+  },
+  "steps": [
+   "Heat oven to 350°F. Line a baking sheet with parchment.",
+   "Whisk the flour, baking powder, salt and cinnamon in a small bowl.",
+   "In a large bowl, stir the yogurt, eggs and vanilla until smooth.",
+   "Add the dry mix to the wet and stir just until no dry flour shows. Batter should hold on a spoon; if runny, add flour 1 Tbsp at a time.",
+   "Gently fold in the apple and berries.",
+   "Scoop about 1/4 cup mounds onto the sheet, about 2 inches apart.",
+   "Bake 20-25 min, until golden and a toothpick comes out clean (add 2-3 min if berries are frozen).",
+   "Cool 10 min on the sheet before serving or freezing."
+  ],
+  "notes": "Amounts are an estimate; the original post gave none. Blueberries swap 1:1. If frozen, don't thaw; toss in 1 tsp flour first. Halve or squash berries for toddlers. Freeze: cool fully, freeze on a tray 1 hr, then bag; keeps about 2-3 months. Reheat 20-30 sec in the microwave from frozen (damp paper towel), or 5 min at 350°F in an air fryer for a crisp outside. Check fruit pockets aren't too hot for kids. Sweeter for adults: 1-2 Tbsp maple syrup in the wet mix (no honey under age 1).",
+  "createdAt": "2026-12-11T04:00:00.000Z"
  }
 ]
