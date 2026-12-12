@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Recipe</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{
+  --paper:#f7f6f2;--surface:#fff;--ink:#1c1f1b;--ink-soft:#5b6158;
+  --rule:#ddded7;--accent:#3f6b3a;--ember:#a8451f;
+  --display:"Fraunces",ui-serif,Georgia,serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --paper:#151814;--surface:#1d211c;--ink:#eceee7;--ink-soft:#a3aa9d;
+  --rule:#2f352d;--accent:#8fc085;--ember:#e08457;color-scheme:dark;}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
+.wrap{max-width:62rem;margin:0 auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:2.25rem 4rem}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,6.5vw,3.3rem);font-weight:700;line-height:1.06;letter-spacing:-.015em}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin-top:1.3rem;padding-top:1.05rem;border-top:2px solid var(--ink);font-size:.82rem}
+.meta div{display:flex;flex-direction:column;min-width:0}
+.meta dt{text-transform:uppercase;letter-spacing:.09em;font-size:.68rem;font-weight:600;color:var(--ink-soft)}
+.meta dd{margin:0;font-weight:500;font-variant-numeric:tabular-nums}
+.tags{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.4rem}
+.tags span{font-size:.72rem;letter-spacing:.04em;padding:.2rem .6rem;border:1px solid var(--rule);border-radius:999px;color:var(--ink-soft)}
+.source{margin-top:1rem;font-size:.85rem;color:var(--ink-soft)}
+a{color:var(--accent)}
+main{display:grid;grid-template-columns:minmax(0,19rem) minmax(0,1fr);gap:2.5rem 3rem;margin-top:2.5rem;align-items:start}
+@media (max-width:900px){main{grid-template-columns:minmax(0,1fr);gap:2.25rem}}
+.panel{background:var(--surface);border:1px solid var(--rule);padding:1.35rem 1.25rem;min-width:0}
+h2{font-size:.78rem;font-family:var(--body);font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);margin-bottom:.95rem}
+ul.ing{list-style:none;margin:0;padding:0}
+ul.ing li{padding:.55rem 0;border-bottom:1px solid var(--rule);font-size:.93rem;line-height:1.45}
+ul.ing li:last-child{border-bottom:0}
+ul.ing li.grp{font-weight:600;letter-spacing:.08em;font-size:.72rem;text-transform:uppercase;color:var(--ember);border-bottom:0;padding-top:1rem}
+ol.method{list-style:none;counter-reset:s;margin:0;padding:0;display:flex;flex-direction:column;gap:1.45rem}
+ol.method li{counter-increment:s;display:grid;grid-template-columns:2rem minmax(0,1fr);gap:.9rem}
+ol.method li::before{content:counter(s);font-family:var(--display);font-size:1.5rem;font-weight:700;line-height:1;color:var(--ember);font-variant-numeric:tabular-nums}
+ol.method p{margin:0}
+.notes{margin-top:3.25rem;border-top:2px solid var(--ink);padding-top:1.6rem}
+.notes h2{color:var(--ink)}
+.notegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.2rem}
+.note{border-left:3px solid var(--accent);padding-left:.95rem;min-width:0}
+.note h3{font-family:var(--body);font-size:.74rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);margin-bottom:.3rem}
+.note p{margin:0;font-size:.9rem;line-height:1.55;color:var(--ink-soft)}
+footer{margin-top:3.25rem;padding-top:1.2rem;border-top:1px solid var(--rule);font-size:.82rem;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+button.copy{font:inherit;font-size:.8rem;padding:.4rem .8rem;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:6px;cursor:pointer}
+button.copy:hover{border-color:var(--accent)}
+.status{padding:3rem 0;color:var(--ink-soft)}
+:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap" id="root"><p class="status">Loading recipe&hellip;</p></div>
+<script>
+var FILES=["recipes-top.json","recipes-latest.json","recipes-new.json","recipes-extra.json","recipes.json"];
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function slug(s){return String(s||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");}
+function wantedId(){
+  var h=(location.hash||"").replace(/^#/,"");
+  if(h) return decodeURIComponent(h);
+  var m=/[?&]id=([^&]+)/.exec(location.search);
+  return m?decodeURIComponent(m[1]):"";
+}
+function isGroup(line){return /^[A-Z0-9 ()&',/-]+$/.test(line)&&line.length<46&&!/\d\s*(tsp|tbsp|cup|oz|lb|g\b|ml)/i.test(line);}
+function noteBlocks(notes){
+  if(!notes) return [];
+  var re=/([A-Z][A-Z0-9'’]*(?:[ ][A-Z0-9'’()&\/.,-]{2,}){0,6})\s*(?::|\s-\s|\s—\s)/g,m,marks=[];
+  while((m=re.exec(notes))!==null){ if(m[1].replace(/[^A-Z]/g,"").length>=4) marks.push({i:m.index,label:m[1],end:m.index+m[0].length}); }
+  if(marks.length<2) return [{label:"Notes",text:notes}];
+  var out=[];
+  if(marks[0].i>0){var lead=notes.slice(0,marks[0].i).trim(); if(lead) out.push({label:"Notes",text:lead});}
+  for(var k=0;k<marks.length;k++){
+    var stop=(k+1<marks.length)?marks[k+1].i:notes.length;
+    var body=notes.slice(marks[k].end,stop).trim().replace(/^[-—:\s]+/,"");
+    if(body) out.push({label:marks[k].label.replace(/[,.\s]+$/,""),text:body});
+  }
+  return out;
+}
+function render(r){
+  document.title=r.title||"Recipe";
+  var bits=[];
+  bits.push('<header><h1>'+esc(r.title)+'</h1><dl class="meta">');
+  if(r.totalTime) bits.push('<div><dt>Time</dt><dd>'+esc(r.totalTime)+'</dd></div>');
+  if(r.servings) bits.push('<div><dt>Serves</dt><dd>'+esc(r.servings)+'</dd></div>');
+  bits.push('</dl>');
+  if(r.tags&&r.tags.length){bits.push('<div class="tags">'+r.tags.map(function(t){return '<span>'+esc(t)+'</span>';}).join("")+'</div>');}
+  if(r.source||r.url){
+    var s=esc(r.source||"Source");
+    bits.push('<p class="source">'+(r.url?('<a href="'+esc(r.url)+'" rel="noopener">'+s+'</a>'):s)+'</p>');
+  }
+  bits.push('</header><main><section class="panel"><h2>Ingredients</h2><ul class="ing">');
+  (r.ingredients||[]).forEach(function(line){
+    bits.push('<li'+(isGroup(line)?' class="grp"':'')+'>'+esc(line)+'</li>');
+  });
+  bits.push('</ul></section><section><h2>Method</h2><ol class="method">');
+  (r.steps||[]).forEach(function(st){bits.push('<li><p>'+esc(st)+'</p></li>');});
+  bits.push('</ol></section></main>');
+  var nb=noteBlocks(r.notes);
+  if(nb.length){
+    bits.push('<section class="notes"><h2>Cook&rsquo;s notes</h2><div class="notegrid">');
+    nb.forEach(function(n){bits.push('<div class="note"><h3>'+esc(n.label)+'</h3><p>'+esc(n.text)+'</p></div>');});
+    bits.push('</div></section>');
+  }
+  bits.push('<footer><span>From a larger collection &mdash; <a href="./">the whole recipe box</a>.</span><button class="copy" type="button" id="cp">Copy link</button></footer>');
+  document.getElementById("root").innerHTML=bits.join("");
+  var cp=document.getElementById("cp");
+  cp.addEventListener("click",function(){
+    var u=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(u).then(function(){cp.textContent="Copied";setTimeout(function(){cp.textContent="Copy link";},1600);},fail);
+    } else fail();
+    function fail(){cp.textContent="Select the address bar";setTimeout(function(){cp.textContent="Copy link";},2200);}
+  });
+}
+function fail(msg){document.getElementById("root").innerHTML='<p class="status">'+msg+' <a href="./">Open the recipe box</a>.</p>';}
+function boot(){
+  var want=wantedId();
+  if(!want){fail("No recipe named in the link.");return;}
+  Promise.all(FILES.map(function(f){
+    return fetch(f,{cache:"no-cache"}).then(function(x){return x.ok?x.json():[];}).catch(function(){return [];});
+  })).then(function(sets){
+    var seen={},all=[];
+    sets.forEach(function(arr){(arr||[]).forEach(function(r){if(r&&r.id&&!seen[r.id]){seen[r.id]=1;all.push(r);}});});
+    var hit=null;
+    for(var i=0;i<all.length;i++){ if(all[i].id===want||slug(all[i].title)===slug(want)){hit=all[i];break;} }
+    if(hit) render(hit); else fail("That recipe was not found.");
+  }).catch(function(){fail("Could not load the recipes.");});
+}
+boot();
+window.addEventListener("hashchange",function(){location.reload();});
+</script>
+</body>
+</html>
