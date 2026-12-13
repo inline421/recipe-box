@@ -53,6 +53,12 @@ ol.method p{margin:0}
 footer{margin-top:3.25rem;padding-top:1.2rem;border-top:1px solid var(--rule);font-size:.82rem;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
 button.copy{font:inherit;font-size:.8rem;padding:.4rem .8rem;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:6px;cursor:pointer}
 button.copy:hover{border-color:var(--accent)}
+.scales{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem}
+.scales button{font:inherit;font-size:.74rem;letter-spacing:.03em;padding:.3rem .65rem;border:1px solid var(--rule);background:transparent;color:var(--ink-soft);border-radius:999px;cursor:pointer}
+.scales button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper);font-weight:600}
+.comp{margin-top:1.5rem;padding-top:1.1rem;border-top:1px solid var(--rule)}
+.comp h3{font-family:var(--body);font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--ember);margin-bottom:.2rem}
+.comp .why{font-size:.82rem;color:var(--ink-soft);margin:.1rem 0 .6rem}
 .status{padding:3rem 0;color:var(--ink-soft)}
 :focus-visible{outline:2px solid var(--ember);outline-offset:2px}
 </style>
@@ -84,6 +90,11 @@ function noteBlocks(notes){
   }
   return out;
 }
+function ingList(arr){
+  return '<ul class="ing">'+(arr||[]).map(function(line){
+    return '<li'+(isGroup(line)?' class="grp"':'')+'>'+esc(line)+'</li>';
+  }).join("")+'</ul>';
+}
 function render(r){
   document.title=r.title||"Recipe";
   var bits=[];
@@ -96,11 +107,24 @@ function render(r){
     var s=esc(r.source||"Source");
     bits.push('<p class="source">'+(r.url?('<a href="'+esc(r.url)+'" rel="noopener">'+s+'</a>'):s)+'</p>');
   }
-  bits.push('</header><main><section class="panel"><h2>Ingredients</h2><ul class="ing">');
-  (r.ingredients||[]).forEach(function(line){
-    bits.push('<li'+(isGroup(line)?' class="grp"':'')+'>'+esc(line)+'</li>');
+  bits.push('</header><main><section class="panel"><h2>Ingredients</h2>');
+  var keys=(r.scales&&typeof r.scales==="object")?Object.keys(r.scales):[];
+  if(keys.length){
+    bits.push('<div class="scales">'+keys.map(function(k,i){
+      return '<button type="button" data-k="'+esc(k)+'" aria-pressed="'+(i===0?"true":"false")+'">'+esc(k)+'</button>';
+    }).join("")+'</div>');
+    bits.push('<div id="inglist">'+ingList(r.scales[keys[0]])+'</div>');
+  } else {
+    bits.push(ingList(r.ingredients));
+  }
+  (r.components||[]).forEach(function(c){
+    bits.push('<div class="comp"><h3>'+esc(c.name||"Component")+'</h3>');
+    if(c.why) bits.push('<p class="why">'+esc(c.why)+'</p>');
+    bits.push(ingList(c.ingredients));
+    (c.steps||[]).forEach(function(st){bits.push('<p class="why">'+esc(st)+'</p>');});
+    bits.push('</div>');
   });
-  bits.push('</ul></section><section><h2>Method</h2><ol class="method">');
+  bits.push('</section><section><h2>Method</h2><ol class="method">');
   (r.steps||[]).forEach(function(st){bits.push('<li><p>'+esc(st)+'</p></li>');});
   bits.push('</ol></section></main>');
   var nb=noteBlocks(r.notes);
@@ -111,6 +135,13 @@ function render(r){
   }
   bits.push('<footer><span>From a larger collection &mdash; <a href="./">the whole recipe box</a>.</span><button class="copy" type="button" id="cp">Copy link</button></footer>');
   document.getElementById("root").innerHTML=bits.join("");
+  Array.prototype.forEach.call(document.querySelectorAll('.scales button'),function(b){
+    b.addEventListener("click",function(){
+      Array.prototype.forEach.call(document.querySelectorAll('.scales button'),function(o){o.setAttribute("aria-pressed","false");});
+      b.setAttribute("aria-pressed","true");
+      document.getElementById("inglist").innerHTML=ingList(r.scales[b.getAttribute("data-k")]);
+    });
+  });
   var cp=document.getElementById("cp");
   cp.addEventListener("click",function(){
     var u=location.href;
