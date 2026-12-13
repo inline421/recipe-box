@@ -1,5 +1,67 @@
 [
  {
+  "id": "kodiak-flapjacks-fixed",
+  "title": "Kodiak Flapjacks, Fixed",
+  "kind": "food",
+  "totalTime": "25 min (10 min of it resting)",
+  "servings": "Half = about 4 flapjacks (1-2 people)",
+  "tags": [
+   "breakfast",
+   "pancakes",
+   "waffles",
+   "kids",
+   "quick",
+   "weekday"
+  ],
+  "source": "The Kodiak Cakes box instructions, rebuilt - the box version is mix and water and nothing else",
+  "url": "",
+  "scales": {
+   "Half (about 4)": [
+    "1/2 cup Kodiak mix",
+    "1/4 tsp baking powder",
+    "1/8 tsp salt",
+    "1/2 tsp sugar, or maple syrup",
+    "1/3 cup whole milk + 1/2 tsp white vinegar or lemon juice (see step 1)",
+    "1 egg - a whole one, see notes",
+    "1 1/2 tsp butter, melted",
+    "1/4 tsp vanilla"
+   ],
+   "Full (about 8)": [
+    "1 cup Kodiak mix",
+    "1/2 tsp baking powder",
+    "1/4 tsp salt",
+    "1 tsp sugar, or maple syrup",
+    "2/3 cup whole milk + 1 tsp white vinegar or lemon juice (see step 1)",
+    "1 egg",
+    "1 Tbsp butter, melted",
+    "1/2 tsp vanilla"
+   ],
+   "Double (about 16)": [
+    "2 cups Kodiak mix",
+    "1 tsp baking powder",
+    "1/2 tsp salt",
+    "2 tsp sugar, or maple syrup",
+    "1 1/3 cups whole milk + 2 tsp white vinegar or lemon juice (see step 1)",
+    "2 eggs",
+    "2 Tbsp butter, melted",
+    "1 tsp vanilla"
+   ]
+  },
+  "steps": [
+   "SOUR THE MILK: stir the vinegar or lemon juice into the whole milk and leave it 5 minutes. It will look faintly curdled - that is right. This stands in for buttermilk, and the acid is what the baking soda already in the Kodiak mix needs in order to lift.",
+   "Whisk the dry together in a bowl: the mix, the baking powder, the salt and the sugar.",
+   "Whisk the egg, melted butter and vanilla into the soured milk.",
+   "Pour the wet into the dry and stir JUST until combined. Lumps are fine and correct. Overmixing develops gluten and gives you flat, rubbery flapjacks.",
+   "REST THE BATTER 10 MINUTES. This is the step that fixes thin. Whole wheat and whey protein hydrate slowly, and the batter visibly thickens as it sits. Do not thin it back out when it does.",
+   "Heat a greased pan or griddle to MEDIUM, about 350F - not the 375F on the box. Too hot and the outside sets before the inside can rise.",
+   "Pour 1/4 cup per flapjack. Cover the pan for the first 90 seconds: the trapped steam is what puffs them.",
+   "Flip once, when the bubbles pop and stay open and the edges look dry. 1-2 min more. Never press down with the spatula."
+  ],
+  "notes": "WHY THE BOX VERSION IS BLAND: it is mix and water. No salt, no fat, no egg, no sugar, no acid. Every addition here is aimed at that. THE TWO THAT MATTER MOST, if you only do two: the salt, and milk instead of water. SALT is almost certainly the main culprit - the mix is under-salted on its own. SOURED WHOLE MILK: whole milk plus a little vinegar or lemon juice gets you most of the way to buttermilk. It fixes flavor and lift at once, because the acid activates the baking soda in the mix. Plain whole milk with no acid still works; it is just less tangy and slightly less puffy, and the added baking powder carries the lift. WHY THEY COME OUT THIN: three reasons, in order. 3/4 cup of liquid per cup of mix is too much - this recipe cuts it to 2/3. The batter needs 10 minutes to hydrate before it reaches its real thickness. And the mix's own leavening is weak for how heavy the batter is, and it dies with age - CHECK THE DATE ON THE BOX, old leavening is a real and common cause. THE HALF BATCH USES A WHOLE EGG on purpose. Half an egg is not worth the trouble, and the extra egg makes the small batch richer and puffier, not worse. If you want it exact, beat one egg and use 2 Tbsp. BROWN THE BUTTER instead of just melting it. Three minutes, and it is a different pancake. EVEN THICKER: hold back a tablespoon of the milk, or separate the egg, whip the white to soft peaks and fold it in at the end. WAFFLES: same batter, add 1 Tbsp oil per cup of mix on top of the butter - waffle irons want more fat than a griddle. CINNAMON: a good pinch per cup of mix, especially for kids. LEFTOVERS: cool completely on a rack, then freeze flat in a bag with parchment between them. Straight from frozen into the toaster.",
+  "createdAt": "2026-12-13T12:00:00.000Z",
+  "rating": 0
+ },
+ {
   "id": "roasted-cabbage-beans-parmesan-cream",
   "title": "Roasted Cabbage & Beans with Parmesan Cream",
   "kind": "food",
