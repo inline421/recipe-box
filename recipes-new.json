@@ -1,5 +1,107 @@
 [
  {
+  "id": "reverse-sear-prime-rib",
+  "title": "Reverse-Sear Prime Rib with Rosemary Potatoes & Carrots",
+  "kind": "food",
+  "totalTime": "About 2 1/2 hr cooking, plus 5 hr or more dry brine",
+  "servings": "8-10 (6 lb boneless)",
+  "tags": [
+   "beef",
+   "prime rib",
+   "roast",
+   "oven",
+   "holiday",
+   "special occasion",
+   "reverse sear"
+  ],
+  "source": "Built around a 6 lb Rastelli's boneless prime rib; method is reverse sear, not the 300F on the package",
+  "url": "",
+  "ingredients": [
+   "THE ROAST",
+   "6 lb boneless prime rib (ribeye roast), tied",
+   "3 Tbsp Diamond Crystal kosher salt (about half that for Morton's)",
+   "Plenty of cracked black pepper",
+   "1-2 Tbsp plain butter or olive oil, for the oven stage only",
+   "See the components below for the garlic herb butter and the vegetables"
+  ],
+  "components": [
+   {
+    "name": "Garlic Herb Butter",
+    "why": "Make it early - it only improves sitting, and the butter has to be properly soft. Two applications, both late. NOT at the start of the roast.",
+    "ingredients": [
+     "8 Tbsp (1 stick) unsalted butter, softened to room temperature",
+     "6 cloves garlic, GRATED on a microplane - not minced",
+     "2 Tbsp fresh rosemary, finely chopped",
+     "2 tsp fresh thyme, chopped (optional)",
+     "1 tsp Dijon mustard",
+     "1 tsp kosher salt",
+     "1 tsp cracked black pepper",
+     "FOR THE FINISHING PORTION ONLY:",
+     "2 Tbsp fresh parsley, chopped",
+     "Zest of 1/2 lemon"
+    ],
+    "steps": [
+     "Mash the butter, garlic, rosemary, thyme, Dijon, salt and pepper together with a fork until evenly streaked.",
+     "Split it: about 3 Tbsp for the sear, the remaining 5 Tbsp for finishing.",
+     "Stir the parsley and lemon zest into the FINISHING portion only. Parsley goes grey and bitter under high heat and lemon zest turns acrid - off the heat they read bright and cut the fat.",
+     "Leave both portions at room temperature until used. Cold butter will not spread onto a cold roast."
+    ]
+   },
+   {
+    "name": "Rosemary Potatoes (par-boiled)",
+    "why": "The par-boil is the single biggest upgrade here. Raw potato wedges do not cook through in 20 min at 500F - they come out hard in the middle. Roughing up the par-boiled surface is what makes them crisp.",
+    "ingredients": [
+     "3 lb Yukon Gold potatoes, skin on, cut into large 2-inch wedges",
+     "2 Tbsp kosher salt, for the boiling water",
+     "3 Tbsp beef fat skimmed from the roast pan, topped up with olive oil",
+     "1 Tbsp fresh rosemary, chopped",
+     "1 tsp kosher salt, 1/2 tsp black pepper",
+     "4 cloves garlic, smashed - added at the flip, NOT before",
+     "Flaky salt, to finish"
+    ],
+    "steps": [
+     "Potatoes into cold salted water. Bring to a boil, then 8-10 min FROM boiling. Done when a knife meets slight resistance - not soft.",
+     "Drain, then shake the colander hard for 5-10 seconds. The edges should look chalky and broken up. That ragged surface is the crust.",
+     "Let them steam dry 5 min, then toss with the beef fat, rosemary, salt and pepper.",
+     "Single layer on a sheet pan, cut sides down, pieces not touching. Into the 500F oven.",
+     "Flip ONCE at 12 min and add the smashed garlic then - garlic added at the start burns black at 500F.",
+     "About 20 min total. Flaky salt the moment they come out, while the surface is hot and oily."
+    ]
+   },
+   {
+    "name": "Roasted Carrots",
+    "why": "Raw, on their own pan. They do not need par-boiling and they release moisture that would soften the potatoes.",
+    "ingredients": [
+     "1 1/2 lb carrots, peeled, cut into 2-inch lengths - halve thick ones lengthwise",
+     "2-3 Tbsp beef fat or olive oil",
+     "2 tsp fresh rosemary, chopped, plus 2-3 whole sprigs laid on the pan",
+     "3/4 tsp kosher salt, 1/4 tsp black pepper"
+    ],
+    "steps": [
+     "Toss everything together and spread in a single layer on a second sheet pan.",
+     "Into the 500F oven alongside the potatoes, about 20 min, flipping once.",
+     "The whole rosemary sprigs perfume the fat and crisp up; eat or discard them."
+    ]
+   }
+  ],
+  "steps": [
+   "DRY BRINE, at least 5 hours ahead, overnight is better: pat the roast bone-dry. Salt it hard all over - every surface, both ends, underneath, and in between the ties. Cracked pepper after. Set it on a wire rack over a RIMMED sheet pan and refrigerate UNCOVERED. No oil, no butter, no herbs yet.",
+   "T minus 3 hr 15 min: out of the fridge onto the counter, still on the rack, uncovered. Pat off any surface moisture.",
+   "T minus 2 hr 30 min: heat the oven to 275F, rack in the lower-middle position.",
+   "T minus 2 hr 15 min: rub the roast with plain butter or olive oil, just enough to coat. Probe thermometer into the thickest part, dead center. Rack and pan straight into the oven - do not transfer it.",
+   "Start checking the probe after about 1 hr 15 min. A 6 lb boneless roast at 275F usually lands between 1 1/2 and 2 hours, but the thermometer decides, never the clock.",
+   "PULL AT 118-120F for medium-rare. Tent loosely with foil and set it somewhere warm. Turn the oven straight up to 500F.",
+   "HARVEST THE DRIPPINGS: pour the sheet pan into a glass measuring cup. Let it settle 2 min. Spoon the clear fat off the top for the vegetables; keep the dark juice underneath for the jus.",
+   "Vegetables in at 500F as the oven climbs - about 20 min. See the components above.",
+   "T minus 8 min: smear the 3 Tbsp sear butter over the roast and put it back in at 500F on the TOP rack for 6-8 min, until browned and sizzling. Watch it the whole time.",
+   "Out. Rest 5 min, snip the ties, carve against the grain into thick slices.",
+   "Dot the finishing butter over the hot slices and let it melt in. Skim the reserved dark juice and spoon it over. Serve."
+  ],
+  "notes": "WORKING BACKWARD FROM A SERVE TIME. Everything after the low roast is fixed at roughly 25 minutes: 20 min of vegetables at 500F overlapping an 8-minute sear, then a 5-minute rest and carving. WORKED EXAMPLE for a 6:30 PM pull: 12:00 noon salt and into the fridge. 3:15 PM out onto the counter. 4:00 PM oven to 275F. 4:15 PM roast in. 5:15 PM start probing. 5:45-6:15 PM pull at 118-120F, tent, oven to 500F. 5:45 PM potatoes into the boiling water. 6:10 PM vegetables into the oven. 6:22 PM flip the vegetables, add the garlic, sear butter on the roast, roast back in on the top rack. 6:30 PM everything out. 6:35 PM carve. IF IT HITS 118F EARLY, just tent it and wait - a 40-minute rest costs nothing here, which is the whole advantage of reverse sear. IF IT IS STILL UNDER 115F fifteen minutes before the sear window, bump the oven to 325F rather than squeezing the sear. DONENESS: pull at 115F for rare (about 125F final), 118-120F for medium-rare (130-133F final), 125F for medium (about 138F final). Carryover is small with reverse sear - maybe 3-5F - and the 500F blast adds another 5F or so. A PROBE THERMOMETER IS NOT OPTIONAL. There is no clock-only version of this worth doing on a roast this expensive. WHY REVERSE SEAR BEATS THE PACKAGE'S 300F: low heat first gives you edge-to-edge pink instead of a grey band under the crust, and the long rest in the middle makes the timing forgiving. The package method works, it is just less even and less flexible. RACK ON, RIMMED PAN. Unlike a braise, this is a dry roast and air has to reach the underside or the bottom sits in drippings and steams grey. A V-rack is ideal, a plain wire cooling rack over a rimmed sheet pan is what most people have and is fine. Bone-in? Then the ribs ARE the rack - set it bones down. Make sure the whole roast sits inside the pan's footprint or the fat drips onto the oven floor and smokes at 500F. Bare metal rack, no nonstick coating, if it is going to 500F. NOTHING IN THE PAN - no water, no broth. You want the drippings concentrating. BONELESS COOKS FASTER than bone-in, because bones insulate. Figure 1 1/2 to 2 hr at 275F for 6 lb instead of the 2 to 2 1/2 a bone-in would take. TIE IT if it is not already tied - butcher's twine every 1 1/2 to 2 inches. A boneless roast left loose cooks unevenly, with the thin end overdone before the center arrives. DO NOT SCORE a boneless roast with only a thin fat layer; you will cut into the meat and bleed juice. Scoring is for a thick fat cap. Fat side up either way, so what fat there is renders down through the roast. BUTTER TIMING IS THE THING MOST RECIPES GET WRONG. Garlic butter sitting in a 275F oven for two hours does not penetrate the meat - it melts off into the pan, and you end up flavoring your sheet pan. Compound butter earns its keep in two places only: right before the high-heat sear, where it browns, and spooned over the carved slices, where you actually taste it. Plain butter or oil at the start is all the surface needs. GRATE THE GARLIC, do not mince it. Minced pieces sit proud on the surface and scorch black at 500F; grated garlic melts into the butter and coats evenly. BEEF FAT IS THE BEST POTATO FAT THERE IS, better than olive oil. At 275F you may only render 2-4 Tbsp, so top up with olive oil to get everything coated - even a couple of spoonfuls changes the flavor. DO NOT PUT THE VEGETABLES UNDER THE RACK. Two hours at 275F in rendered fat is braising, not roasting: they come out soft and greasy and never crisp, and a cooling rack leaves barely half an inch of clearance anyway. Separate pan, beef fat, 500F. TWO PANS, FOR SPACE. Potatoes and carrots can share in principle, but 4 1/2 lb of vegetables in one layer will not fit on one sheet. Crowding is what steams them. Swap the pans between racks at the flip. Three pans in the oven at 6:22 is tight - roast on top, vegetables below; if you only have two usable racks, put both vegetable pans side by side on the bottom and the roast above. DON'T FLIP THE POTATOES MORE THAN ONCE - each flip breaks the crust that is forming. OPTIONAL CAST IRON SEAR: a ripping-hot cast iron skillet with a film of neutral oil, 60-90 seconds per side with tongs, browns far harder than a 500F oven. The tradeoff is that a 6 lb tied roast is awkward to manhandle onto four or five sides and it will smoke the kitchen. The oven is easier and perfectly good. PAN JUS: the dark juice left after skimming the fat is already a sauce. For more volume, splash 1/2 cup beef broth or red wine onto the hot sheet pan, scrape up the browned bits, simmer 2 min and combine. Salt to taste. HORSERADISH CREAM, 2 minutes and worth it: 1/2 cup sour cream, 2-3 Tbsp drained prepared horseradish, 1 tsp Dijon, a squeeze of lemon, salt and pepper. Stir and refrigerate until serving - it cuts the richness. LONGER DRY BRINE IS BETTER: 5 hours works, overnight to 48 hours is better. The salt needs time to dissolve, draw in, and season the meat through rather than just the surface.",
+  "createdAt": "2026-12-29T17:00:00.000Z",
+  "rating": 0
+ },
+ {
   "id": "tortellini-soup-sausage-kale",
   "title": "Tortellini Soup with Italian Sausage and Kale",
   "kind": "food",
